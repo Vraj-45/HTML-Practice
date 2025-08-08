@@ -1,0 +1,15 @@
+/* css/styles.css */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  margin: 20px;
+  color: #222;
+}
+nav ul { list-style: none; padding:0; }
+nav li { margin: 4px 0; }
+nav a { text-decoration: none; color: #0066cc; }
+nav a:hover { text-decoration: underline; }
+table { border-collapse: collapse; width: 100%; max-width:700px; }
+table, th, td { border: 1px solid #ccc; padding: 6px; }
+.green { color: green; }
+.external { border: 1px dashed #aaa; padding: 8px; margin-top:8px; }

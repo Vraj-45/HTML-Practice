@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Forms</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+    <h1>Form demo</h1>
+    <form action="#" method="post" enctype="multipart/form-data" autocomplete="on">
+        <label for="name">Name</label><br />
+        <input id="name" name="name" type="text" placeholder="name" required minlength="3" maxlength="50" /><br />
+
+        <label for="email">Email:</label><br />
+        <input id="email" name="email" type="email" placeholder="email@example.com" required /><br />
+
+        <fieldset>
+            <legend>Choose options</legend>
+            <input type="checkbox" id="news" name="news" checked />
+            <label for="news">Subscribe to news</label><br />
+            <input type="radio" id="male" name="gender" value="M" />
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="F" />
+            <label for="female">Female</label>
+        </fieldset>
+
+        <label for="color">Favorite color:</label>
+        <input id="color" name="color" type="color" value="#ff0000" /><br />
+
+        <label for="file">Upload file:</label>
+        <input id="file" name="file" type="file" /><br />
+
+        <label for="bio">Bio:</label><br />
+        <textarea id="bio" name="bio" rows="4" cols="40" placeholder="Tell us something..."></textarea><br />
+
+        <label for="country">Country:</label>
+        <select id="country" name="country">
+            <option value="">--Choose--</option>
+            <option value="in">India</option>
+            <option value="us">United States</option>
+        </select><br /><br />
+
+        <input type="submit" value="Send" />
+    </form>
+</body>
+
+</html>
